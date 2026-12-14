@@ -1,14 +1,8 @@
 # ReadMe
 
-The condition 0-1 files in `data/diagnosis` are sliced text files. The first row is the English sensor names. Each following row is time plus the 26 channels.
+This repository provides the experimental scripts used in our study, covering anomaly detection, fault diagnosis, transfer learning, multimodal fusion, and the impact of different numbers of acoustic channels. The corresponding experimental results and performance comparisons are presented in [Supplementary Materials.pdf]
 
-The transfer files are preprocessed window features. Each row is one window, and the first row is the English feature names.
-
-- `data/diagnosis`: condition 0-1 slices used by anomaly detection, fault diagnosis, multimodal fusion, and acoustic-channel experiments
-- `data/transfer/source`: preprocessed source features, condition 0-1
-- `data/transfer/target`: preprocessed target features, condition 0-2
-
-Anomaly detection, fault diagnosis, multimodal fusion, and acoustic-channel experiments read the same condition 0-1 files. Transfer learning uses source condition 0-1 and target condition 0-2. `rpm.txt` in each transfer folder records the class speed used in the run log.
+The dataset is not publicly available at this stage. The dataset will be made publicly available upon publication of the associated paper. The following sections describe the expected data structure, input formats, and execution procedures for each experiment.
 
 ## Anomaly detection
 

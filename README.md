@@ -2,7 +2,7 @@
 
 This repository provides the experimental scripts used in our study, covering anomaly detection, fault diagnosis, transfer learning, multimodal fusion, and the impact of different numbers of acoustic channels. The corresponding experimental results and performance comparisons are presented in [Supplementary Materials.pdf]
 
-The dataset is not publicly available at this stage. The dataset will be made publicly available upon publication of the associated paper. The following sections describe the expected data structure, input formats, and execution procedures for each experiment.
+The dataset is not publicly available at this stage. The dataset will be made publicly available upon acceptance of the associated paper. The following sections describe the expected data structure, input formats, and execution procedures for each experiment.
 
 ## Anomaly detection
 
